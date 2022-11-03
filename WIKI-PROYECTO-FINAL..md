@@ -1,4 +1,4 @@
-# **1# Metodología**:
+# **Metodología**:
 
 ![WhatsApp Image 2022-11-02 at 8 50 05 PM-2](https://user-images.githubusercontent.com/72806691/199634085-bb29fb2d-c3d1-4fd6-90e4-3f4ba151ee74.jpeg)
 
@@ -11,6 +11,20 @@ Se puede observar que en cada cluster, se encuentra una red diferente, que, perm
 
 
 Para la red campus, se realizaron los procesos de: subneteo,configuracion DHCP, sub-interfaces, y protocolo PVRST(per vlan rapid spanning tree). Y adicionalmente se utilizo el debido cableado estructurado.
+El DHCP configuro la direcciones de IP de la siguente manera:
+
+![Imagen de WhatsApp 2022-11-02 a las 23 18 44](https://user-images.githubusercontent.com/72806691/199647589-e560357a-0071-4049-b85f-378f648b7e91.jpg)
+
+esto previamente configurado con los rangos de subneto, que quedaron de la siguiente manera:
+
+VLAN 35: 192.69.0.1-192.69.0.254
+
+VLAN 20: 192.69.1.1-192.69.1.254
+
+VLAN 40: 192.69.2.1-192.69.2.254
+
+VLAN 55: 192.69.3.2-192.69.3.254
+
 para cada subred se utilizaron los siguientes comandos:
 
 -configure terminal
@@ -134,7 +148,7 @@ Acontinuación se puede observar el cableado estructurado desde la parte física
 
 ![Imagen de WhatsApp 2022-11-02 a las 21 04 02](https://user-images.githubusercontent.com/72806691/199638593-0cb24b9a-fa39-44fa-b2c2-b54cc012d3d4.jpg)
 
-# _**2# Resultados**_
+# _**Resultados**_
 
 ## _**//CAMPUS//**_
 
@@ -193,3 +207,10 @@ Se puede comprobar que el multilayer switch esta configurado correctamente graci
 
 ![Imagen de WhatsApp 2022-11-02 a las 23 10 53](https://user-images.githubusercontent.com/72806691/199646221-257e1bd2-6734-41fe-be8a-7baf1fc2f8ea.jpg)
 
+En la siguiente imagen se puede comprobar que RIP versión 2 quedo bien configurado
+
+![Imagen de WhatsApp 2022-11-02 a las 23 21 57](https://user-images.githubusercontent.com/72806691/199647283-85e8c5ea-5ea0-4c72-8570-c3c197fb4a6d.jpg)
+
+# _**CONCLUSIONES**_
+
+Se logro crear las diferentes topologias de red pedidas y comprobar la respectiva conexión reforzando temas como subneteo, DHCP, router inter-VLAN, todo esto gracias al esfuerzo en equipo y se pudo aprender de manera autonoma algunos conceptos y procemientos no mostrados directamente en clase. 
