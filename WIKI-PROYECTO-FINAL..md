@@ -225,3 +225,15 @@ En la siguiente imagen se puede comprobar que RIP versión 2 quedo bien configur
 En este proyecto se logró crear las diferentes topologías de red requeridas y comprobar la respectiva conexión, así mismo, nos dimos cuenta que fue necesario aplicar los conocimientos adquiridos en las clases de subneteo, DHCP, router inter-VLAN, entre otras, de misma manera pudimos reforzar los conocimientos implementados en los últimos laboratorios para el cableado estructurado y la configuración básica de los dispositivos. Cabe recalcar que este proyecto no se hubiese podido concluir sin el esfuerzo en equipo y aprender de manera autónoma algunos conceptos y procedimientos no mostrados directamente en clase. 
 
 # _**Referencias**_
+
+[1](2020, April 21)Configure InterVLAN Routing on Layer 3 Switches-https://www.cisco.com/c/en/us/support/docs/lan-switching/inter-vlan-routing/41860-howto-L3-intervlanrouting.html
+
+[2](2022, June 27)Configure IP Addresses and Unique Subnets for New Users-https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html
+
+[3](2015, August 11)Configurar DHCP por VLAN en equipos CISCO, Packet Tracer-https://www.seguridadyfirewall.cl/2015/08/configurar-dhcp-por-vlan-en-equipos.html
+
+[4](2008, January 21)Ejemplo de Configuración de VLANs en Puntos de Acceso Aironet-https://www.cisco.com/c/es_mx/support/docs/wireless-mobility/wireless-lan-wlan/69773-vlan-ap-config.html
+
+[5]Soluciones de Cisco para edificios inteligentes-https://www.cisco.com/c/es_mx/solutions/smart-building.html
+
+[6](2021, March 25)Generador de referencias IEEE online-https://www.grafiati.com/es/blogs/ieee-referencing-generator/
