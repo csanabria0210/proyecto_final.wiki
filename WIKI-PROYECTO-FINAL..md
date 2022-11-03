@@ -1,4 +1,4 @@
-# **Metodología**:
+# **1# Metodología**:
 
 ![WhatsApp Image 2022-11-02 at 8 50 05 PM-2](https://user-images.githubusercontent.com/72806691/199634085-bb29fb2d-c3d1-4fd6-90e4-3f4ba151ee74.jpeg)
 
@@ -134,6 +134,62 @@ Acontinuación se puede observar el cableado estructurado desde la parte física
 
 ![Imagen de WhatsApp 2022-11-02 a las 21 04 02](https://user-images.githubusercontent.com/72806691/199638593-0cb24b9a-fa39-44fa-b2c2-b54cc012d3d4.jpg)
 
+# _**2# Resultados**_
+
+## _**//CAMPUS//**_
+
+## _**Asignacion de IP a los computadores mediante DHCP:**_
+
+![Imagen de WhatsApp 2022-11-02 a las 22 47 17](https://user-images.githubusercontent.com/72806691/199644705-e641908d-6947-462d-a6fa-0fb076ceaefe.jpg)
+
+![Imagen de WhatsApp 2022-11-02 a las 22 45 32](https://user-images.githubusercontent.com/72806691/199643997-aaef276e-02e2-4e33-b101-e2329500659b.jpg)
 
 
+## _**Creación y configuaración de VLANs:**_
+
+![Imagen de WhatsApp 2022-11-02 a las 22 43 33](https://user-images.githubusercontent.com/72806691/199644953-1a9d88b5-c9aa-43a1-aa7f-52eace216116.jpg)
+
+
+## _**Configuración Basica de los Switch y Router:**_
+
+![Imagen de WhatsApp 2022-11-02 a las 22 46 32](https://user-images.githubusercontent.com/72806691/199644337-23f89efd-6583-4e2e-b00a-d5032fbfdd00.jpg)
+
+
+![Imagen de WhatsApp 2022-11-02 a las 22 44 22](https://user-images.githubusercontent.com/72806691/199644386-3b668e7b-2b98-4306-bb9a-04381d35c6ae.jpg)
+
+
+## _**Spanning Tree**_
+
+
+![Imagen de WhatsApp 2022-11-02 a las 22 45 00](https://user-images.githubusercontent.com/72806691/199644055-4ef6f445-1c04-42d8-be61-a72bcf2ac1a4.jpg)
+
+
+## _**Comprobación de creación de subinterfaces para intervlan-Routing:**_
+
+![Imagen de WhatsApp 2022-11-02 a las 22 51 43](https://user-images.githubusercontent.com/72806691/199644568-d8487c30-2f6c-43c2-a8ee-945799c727ac.jpg)
+
+![Imagen de WhatsApp 2022-11-02 a las 22 54 59](https://user-images.githubusercontent.com/72806691/199645026-9394281d-0724-4647-803b-829e0a9888b5.jpg)
+
+## _**//CASA INTELIGENTE//**_
+
+La conexión hecha mediante el home gateway nos demuestra que los dispositivos se conectaron correctamente y que desde la PC 18 podemos acceder a la interfaz de Home 
+
+![Imagen de WhatsApp 2022-11-02 a las 23 00 46](https://user-images.githubusercontent.com/72806691/199645500-7222039d-8a2e-4a46-909b-a2036da37a87.jpg)
+
+
+Ademas al interactuar de desde la interfaz de home, los dispositivos obedecen la indicaciones dadas.
+
+## _**//OFICINA//**_
+
+Se puede apreciar que se hizo una conexión exitosa ya que los dispositivos inalambricos estan asignados con la IP requerido por la gia del proyecto.
+
+![Imagen de WhatsApp 2022-11-02 a las 23 08 58](https://user-images.githubusercontent.com/72806691/199646043-c500203d-2b59-419d-9baf-047614662a0d.jpg)
+
+Además de que se puede acceder a la interfaz del controlador desde la PC admin 
+
+![Imagen de WhatsApp 2022-11-02 a las 23 09 50](https://user-images.githubusercontent.com/72806691/199646185-092d6396-d27c-4881-a83e-ba1c843de4f9.jpg)
+
+Se puede comprobar que el multilayer switch esta configurado correctamente gracias a la siguiente imagen:
+
+![Imagen de WhatsApp 2022-11-02 a las 23 10 53](https://user-images.githubusercontent.com/72806691/199646221-257e1bd2-6734-41fe-be8a-7baf1fc2f8ea.jpg)
 
